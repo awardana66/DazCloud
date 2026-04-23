@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DazCloud Digital Asset Zone Cloud</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        .hero-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+        }
+        .cloud-icon {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%,100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800">
+
+<!-- NAVBAR -->
+<nav class="bg-white/80 backdrop-blur-md fixed w-full z-50 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="flex justify-between items-center h-16">
+
+            <div class="flex items-center space-x-3">
+                <img src="logo.PNG" class="h-10 hover:scale-110 transition">
+                <span class="text-2xl font-bold">DazCloud</span>
+            </div>
+
+            <div class="hidden md:flex space-x-8">
+                <a href="#home">Home</a>
+                <a href="#about">Tentang</a>
+                <a href="#fitur">Fitur</a>
+                <a href="#harga">Harga</a>
+                <a href="#kontak">Kontak</a>
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero-bg min-h-screen flex items-center justify-center text-white pt-16">
+    <div class="text-center px-4">
+        <div class="cloud-icon text-6xl mb-8">
+            <i class="fas fa-cloud-upload-alt"></i>
+        </div>
+
+        <h1 class="text-5xl font-bold mb-6">Storage Cloud Aman & Lokal</h1>
+        <p class="text-xl mb-10">Solusi penyimpanan data modern untuk bisnis Anda</p>
+
+        <a href="#kontak" class="bg-blue-600 px-10 py-4 rounded-full hover:bg-blue-700">
+            Hubungi Kami
+        </a>
+    </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section class="py-20 bg-white text-center">
+    <h2 class="text-4xl font-bold mb-12">Kenapa Pilih DazCloud?</h2>
+
+    <div class="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
+        <div>
+            <i class="fas fa-headset text-4xl text-blue-600 mb-4"></i>
+            <h3 class="font-bold">Support 24/7</h3>
+            <p>Tim responsif & siap membantu kapan saja</p>
+        </div>
+
+        <div>
+            <i class="fas fa-shield-alt text-4xl text-green-600 mb-4"></i>
+            <h3 class="font-bold">Aman</h3>
+            <p>Enkripsi tingkat tinggi</p>
+        </div>
+
+        <div>
+            <i class="fas fa-server text-4xl text-purple-600 mb-4"></i>
+            <h3 class="font-bold">Server Lokal</h3>
+            <p>Akses cepat di Indonesia</p>
+        </div>
+
+        <div>
+            <i class="fas fa-bolt text-4xl text-yellow-500 mb-4"></i>
+            <h3 class="font-bold">Cepat</h3>
+            <p>Performa tinggi & stabil</p>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 bg-gray-50 text-center">
+    <h2 class="text-4xl font-bold mb-6">Tentang Kami</h2>
+    <p class="max-w-3xl mx-auto text-gray-600">
+        DazCloud adalah penyedia layanan cloud storage berbasis di Indonesia yang fokus pada keamanan, kecepatan, dan kemudahan penggunaan.
+    </p>
+</section>
+
+<!-- FITUR -->
+<section id="fitur" class="py-24 bg-white text-center">
+    <h2 class="text-4xl font-bold mb-12">Fitur Unggulan</h2>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div class="p-6 bg-blue-50 rounded-xl">
+            <i class="fas fa-lock text-4xl text-blue-600 mb-4"></i>
+            <h3 class="font-bold">Keamanan</h3>
+            <p>Enkripsi AES-256</p>
+        </div>
+
+        <div class="p-6 bg-green-50 rounded-xl">
+            <i class="fas fa-infinity text-4xl text-green-600 mb-4"></i>
+            <h3 class="font-bold">Skalabilitas</h3>
+            <p>Upgrade tanpa downtime</p>
+        </div>
+
+        <div class="p-6 bg-purple-50 rounded-xl">
+            <i class="fas fa-mobile-alt text-4xl text-purple-600 mb-4"></i>
+            <h3 class="font-bold">Akses Mudah</h3>
+            <p>Multi device</p>
+        </div>
+    </div>
+</section>
+
+<!-- HARGA -->
+<section id="harga" class="py-24 bg-gray-50 text-center">
+    <h2 class="text-4xl font-bold mb-12">Paket Harga</h2>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+        <div class="p-8 bg-white rounded-xl shadow">
+            <h3 class="text-xl font-bold">Basic</h3>
+            <p class="text-3xl my-4">Rp50rb</p>
+            <p>10GB Storage</p>
+        </div>
+
+        <div class="p-8 bg-blue-600 text-white rounded-xl shadow scale-105">
+            <h3 class="text-xl font-bold">Pro</h3>
+            <p class="text-3xl my-4">Rp150rb</p>
+            <p>100GB Storage</p>
+        </div>
+
+        <div class="p-8 bg-white rounded-xl shadow">
+            <h3 class="text-xl font-bold">Enterprise</h3>
+            <p class="text-3xl my-4">Custom</p>
+            <p>Unlimited</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA BARU -->
+<section class="py-20 bg-blue-600 text-white text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-4">
+        Konsultasi Solusi Cloud untuk Bisnis Anda
+    </h2>
+
+    <p class="text-lg text-blue-100 mb-8 max-w-2xl mx-auto">
+        Diskusikan kebutuhan storage, keamanan, dan skalabilitas dengan tim kami.
+        Kami bantu rekomendasikan solusi terbaik sesuai kebutuhan Anda.
+    </p>
+
+    <div class="flex flex-col md:flex-row justify-center gap-4">
+        <a href="#kontak" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100">
+            Hubungi Tim Kami
+        </a>
+
+        <a href="#harga" class="border border-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600">
+            Lihat Paket Harga
+        </a>
+    </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" class="py-24 bg-gray-900 text-white text-center">
+    <h2 class="text-4xl font-bold mb-6">Kontak</h2>
+    <p>info@dazcloud.com | +62 21 12345678</p>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-800 text-center text-gray-400 py-6">
+    Copyright © 2026 DazCloud Digital Asset Zone Cloud. All Rights Reserved.
+</footer>
+
+</body>
+</html>
